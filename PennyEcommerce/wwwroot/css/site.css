@@ -790,3 +790,239 @@ input {
     flex-wrap: wrap;
   }
 }
+
+.shop-page-section {
+  padding: 2rem 0 0;
+}
+
+.shop-page-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.shop-page-header h1,
+.shop-description-card h2,
+.shop-side-story h2 {
+  margin: 0.9rem 0 0;
+  font-size: clamp(2.2rem, 4vw, 3.7rem);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+}
+
+.shop-page-header p,
+.shop-description-card p,
+.shop-side-story p,
+.toolbar-summary span {
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.shop-layout {
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.shop-sidebar,
+.shop-main-content {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.shop-filter-card,
+.shop-side-story,
+.shop-toolbar,
+.shop-description-card {
+  padding: 1.6rem;
+  border-radius: var(--radius-xl);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: var(--shadow);
+}
+
+.shop-filter-header,
+.toolbar-summary,
+.shop-product-top,
+.shop-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.shop-filter-header a,
+.toolbar-sort {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.filter-group + .filter-group {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.filter-group h2 {
+  margin: 0 0 0.95rem;
+  font-size: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.filter-list {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--muted);
+}
+
+.filter-option input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: #171717;
+}
+
+.rating-option span {
+  letter-spacing: 0.08em;
+}
+
+.shop-side-story {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(244, 231, 221, 0.95));
+}
+
+.shop-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.toolbar-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.toolbar-chip,
+.toolbar-sort,
+.shop-page-link,
+.shop-product-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.toolbar-chip {
+  padding: 0.7rem 1rem;
+  font-weight: 600;
+}
+
+.toolbar-chip.active,
+.shop-page-link.active {
+  background: #171717;
+  border-color: #171717;
+  color: #fff;
+}
+
+.toolbar-chip.active-soft {
+  background: #f6e7dd;
+  color: #8f5c45;
+}
+
+.toolbar-sort {
+  padding: 0.8rem 1rem;
+}
+
+.shop-product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.shop-product-card {
+  padding-top: 1.1rem;
+}
+
+.shop-product-top {
+  margin: 0 0.2rem 0.8rem;
+}
+
+.shop-product-tag {
+  padding: 0.4rem 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.shop-product-media {
+  height: 220px;
+}
+
+.shop-description-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(235, 241, 249, 0.92));
+}
+
+.shop-pagination {
+  justify-content: center;
+  padding: 0.5rem 0 0;
+}
+
+.shop-page-link {
+  min-width: 2.8rem;
+  height: 2.8rem;
+  padding: 0 1rem;
+  font-weight: 600;
+}
+
+.shop-page-link.next {
+  min-width: auto;
+}
+
+@media (max-width: 1199.98px) {
+  .shop-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 991.98px) {
+  .shop-page-header,
+  .shop-toolbar,
+  .toolbar-summary {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .shop-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .shop-filter-card,
+  .shop-side-story,
+  .shop-toolbar,
+  .shop-description-card {
+    padding: 1.25rem;
+  }
+
+  .shop-product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-pagination {
+    flex-wrap: wrap;
+  }
+}
